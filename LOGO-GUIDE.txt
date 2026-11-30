@@ -1,0 +1,17 @@
+SADGURU TUTORIALS LOGO PACK
+
+Kaun si file kahan lagayein
+logo-original.png ........ asli photo, backup ke liye rakhein
+logo-1024.png / 512 ...... print, banner, flex, visiting card (safed background)
+logo-256 / 192 / 128 / 64  WhatsApp profile, social media, chhote use
+logo-transparent-1024/512  bina background ke. Rangeen ya photo background par lagane ke liye
+logo-emblem-512 / 256 .... sirf topi, kitab aur suraj. Naam ke bina, chhoti jagah ke liye (app header)
+logo-emblem-transparent-512  emblem bina background ke
+
+Brand rang (approx.)
+Navy   #031e4d
+Orange #fb820b
+
+Note
+- Ye sab PNG (pixel) files hain, asli photo se bani hain. Bahut bada print (jaise bade flex) ke liye vector (SVG) logo ek designer se banwa lein, kyunki PNG ko bahut bada karne par dhundhla hota hai.
+- Transparent files automatic tareeke se bani hain. Kinaron par halka safed ghera dikh sakta hai. Agar dikhe to designer se saaf version lein.
